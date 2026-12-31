@@ -1,0 +1,417 @@
+{
+ "tuan": 1,
+ "tieuDe": "Chất khí: Ba trăm năm tranh luận về hạt khí",
+ "moDau": "<p>Tài liệu này đi theo một câu hỏi xuyên suốt: hạt khí đẩy lên thành bình như những chiếc lò xo bị nén, hay như những viên đạn bay liên tục? Mỗi phần kể một chặng của cuộc tranh luận, rút ra lí thuyết, nêu ví dụ có lời giải, rồi đến bài tập để em tự luyện. Bài tập chia bốn mức: mức 1 (áp dụng trực tiếp), mức 2 (kết hợp hai bước), mức 3 (bài toán thực tế), mức 4 (nâng cao, Olympiad).</p><p><strong>Mục tiêu.</strong> Học xong tuần này, em có thể:</p><ol><li>Giải thích áp suất và nhiệt độ theo thuyết động học phân tử; chứng minh pV = ⅓Nm⟨v²⟩ và suy ra ⟨ε⟩ = 3/2·kT.</li><li>Vận dụng phương trình trạng thái khí lí tưởng, định luật Dalton và định luật Graham cho bài toán định lượng.</li><li>Phân biệt ba loại tốc độ phân tử và đọc được đồ thị phân bố Maxwell.</li><li>Giải thích độ lệch của khí thực qua hệ số nén Z, ý nghĩa của a và b trong phương trình van der Waals, và điểm tới hạn.</li><li>Kể lại tiến trình lịch sử của thuyết động học và chỉ ra bằng chứng nào đã phân xử giữa các mô hình.</li></ol><p><strong>Tài liệu đọc.</strong> Nguyễn Đình Chi, <em>Hóa học đại cương</em>, chương 9 (Chất khí). Đọc thêm: Petrucci, <em>General Chemistry</em> 10th ed., chương 6.</p><p><strong>Hằng số dùng trong tài liệu.</strong> R = 8,314 J·mol⁻¹·K⁻¹ = 0,08314 L·bar·mol⁻¹·K⁻¹ = 0,08206 L·atm·mol⁻¹·K⁻¹; k = 1,380649 × 10⁻²³ J/K (chính xác, theo định nghĩa SI 2019); N<sub>A</sub> = 6,022 × 10²³ mol⁻¹; g = 9,81 m/s²; 1 atm = 101 325 Pa = 1,01325 bar = 760 mmHg; 0 °C = 273,15 K.</p>",
+ "phan": [
+  {
+   "so": "1",
+   "ten": "Biển không khí và khái niệm áp suất",
+   "muc": [
+    {
+     "ma": "1.1",
+     "ten": "Câu chuyện: từ &quot;nỗi ghê sợ chân không&quot; đến biển không khí",
+     "loai": "cau-chuyen",
+     "html": "<p>Thợ giếng ở Florence đầu thế kỉ 17 biết rằng bơm hút không kéo nước lên cao quá khoảng 10 m. Vật lí Aristotle nói nước bị hút lên vì &quot;tự nhiên ghê sợ chân không&quot;, nhưng không giải thích được vì sao nỗi ghê sợ ấy dừng ở 10 m.</p><p>Năm 1643, Torricelli thử với thủy ngân, nặng gấp khoảng 13,6 lần nước: cột thủy ngân trong ống úp ngược dừng ở khoảng 76 cm, đúng bằng 10,3 m : 13,6. Ông đề xuất cách giải thích mới: không có sức hút nào cả; trọng lượng của không khí đè lên mặt thủy ngân trong chậu đẩy cột lên. Chúng ta sống dưới đáy một biển không khí.</p><p>Phe cho rằng chân không không thể có (trong đó có Descartes) phản bác: khoảng trống trên cột thủy ngân chứa một thứ vật chất tinh tế. Pascal nghĩ ra phép thử phân xử. Nếu cột thủy ngân được đỡ bởi trọng lượng không khí thì lên cao nó phải ngắn lại; &quot;nỗi ghê sợ chân không&quot; thì không có lí do gì để đổi theo độ cao. Ngày 19/9/1648, Florin Périer mang ống Torricelli lên đỉnh Puy de Dôme, cao hơn chân núi khoảng 1000 m, và để một ống đối chứng ở chân núi. Cột thủy ngân giảm từ khoảng 711,7 mm xuống 627,1 mm; ống đối chứng không đổi.</p>"
+    },
+    {
+     "ma": "1.2",
+     "ten": "Lí thuyết: áp suất",
+     "loai": "li-thuyet",
+     "html": "<p>Áp suất là độ lớn lực tác dụng vuông góc lên một đơn vị diện tích:</p><div class=\"ct\"><span>p = F / S</span><small>(đơn vị SI: Pa = N/m²)</small></div><p>Áp suất của một cột chất lỏng (hay chất khí) cao h, khối lượng riêng ρ là p = ρgh. Áp kế thủy ngân đo áp suất bằng chiều cao cột thủy ngân mà áp suất ấy đỡ được.</p><div class=\"bang\"><table><thead><tr><th>Đơn vị</th><th>Quy đổi</th></tr></thead><tbody><tr><td>1 atm</td><td>101 325 Pa = 760 mmHg (torr)</td></tr><tr><td>1 bar</td><td>10⁵ Pa = 0,98692 atm</td></tr><tr><td>1 mmHg</td><td>133,32 Pa</td></tr></tbody></table></div><p>Phân biệt <strong>áp suất tuyệt đối</strong> (đo so với chân không) và <strong>áp suất đo</strong> (đồng hồ ở trạm bơm, đo so với khí quyển): p<sub>tuyệt đối</sub> = p<sub>đo</sub> + p<sub>khí quyển</sub>. Mọi công thức của chương này dùng áp suất tuyệt đối.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 1.</strong> Khí &quot;đè&quot; lên thành bình giống vật nặng đè lên bàn không? Nếu có, vì sao khí đẩy lên cả nắp bình?</p><p><em>Trả lời.</em> Không giống. Vật nặng chỉ đè xuống vì nguyên nhân là trọng lực. Trong một bình cao 1 m chứa không khí 1 atm, áp suất ở đáy chỉ lớn hơn ở nắp khoảng ρgh ≈ 1,2 × 9,81 × 1 ≈ 12 Pa, tức 10⁻⁴ lần áp suất. Phần còn lại không đến từ trọng lực mà từ chuyển động của phân tử theo mọi hướng: số phân tử bay lên đập vào nắp bằng số phân tử bay xuống đập vào đáy. (Áp suất khí quyển mà Torricelli đo thì đúng là do trọng lượng cả cột không khí phía trên; nhưng không khí tại một chỗ truyền áp suất ấy theo mọi hướng bằng chuyển động phân tử.)</p></section><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 2.</strong> Lực là vectơ. Vì sao áp suất, là lực chia diện tích, lại là đại lượng vô hướng?</p><p><em>Trả lời.</em> Trong chất lưu đứng yên, đặt một mảnh bề mặt nhỏ diện tích dA theo bất kì hướng nào, lực lên nó luôn vuông góc với bề mặt và có độ lớn p·dA với cùng một số p. Hướng của lực do bề mặt quyết định; chất lưu chỉ cung cấp con số p. Ở cấp phân tử, lí do là chuyển động của phân tử không có hướng ưu tiên (đẳng hướng).</p></section>"
+    },
+    {
+     "ma": "1.3",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 1.1.</strong> Dùng số liệu của Périer: chênh lệch 711,7 − 627,1 = 84,6 mmHg giữa chân núi và đỉnh cao hơn 1000 m. Tính khối lượng riêng trung bình của lớp không khí ở giữa (ρ<sub>Hg</sub> = 13 595 kg/m³). Con số có hợp lí không?</p><p><em>Lời giải.</em> Áp suất do 84,6 mmHg: p = ρ<sub>Hg</sub>·g·h = 13 595 × 9,81 × 0,0846 = 1,13 × 10⁴ Pa. Chính lớp không khí dày 1000 m đã tạo ra áp suất ấy: ρ × 9,81 × 1000 = 1,13 × 10⁴, suy ra <strong>ρ ≈ 1,15 kg/m³</strong>. Không khí ở mặt đất có khoảng 1,2 kg/m³ và loãng dần khi lên cao, nên con số khớp định lượng với giả thuyết trọng lượng không khí, không chỉ khớp về chiều.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 1.2.</strong> Đồng hồ ở trạm bơm chỉ lốp xe 2,20 bar. Áp suất tuyệt đối trong lốp là bao nhiêu atm? (Áp suất khí quyển 1,01 bar.)</p><p><em>Lời giải.</em> p<sub>tuyệt đối</sub> = 2,20 + 1,01 = 3,21 bar. Cứ 1,01325 bar là 1 atm, vậy 3,21 bar là 3,21 : 1,01325 = <strong>3,17 atm</strong>.</p></section>"
+    },
+    {
+     "ma": "1.4",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t1-b1.1",
+       "ma": "1.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Áp suất khí quyển trên đỉnh Everest khoảng 253 mmHg. Đổi ra atm, bar và kPa.</p>"
+      },
+      {
+       "id": "t1-b1.2",
+       "ma": "1.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Nếu thay thủy ngân bằng nước (ρ = 1000 kg/m³) trong ống Torricelli, ở 1 atm cột nước cao bao nhiêu mét?</p>"
+      },
+      {
+       "id": "t1-b1.3",
+       "ma": "1.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một người lặn ở độ sâu 30 m dưới mặt biển (ρ<sub>nước biển</sub> = 1025 kg/m³). Tính áp suất tuyệt đối tác dụng lên người đó (bar). Nếu nín thở và nổi lên mặt nước, thể tích khí trong phổi tăng khoảng bao nhiêu lần (coi nhiệt độ không đổi)?</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "2",
+   "ten": "Lò xo của không khí: các định luật khí và phương trình trạng thái",
+   "muc": [
+    {
+     "ma": "2.1",
+     "ten": "Câu chuyện: Boyle, Linus và ống chữ J",
+     "loai": "cau-chuyen",
+     "html": "<p>Năm 1660, Robert Boyle cùng Robert Hooke chế tạo bơm chân không và cho rằng không khí có &quot;lò xo&quot;: bị nén thì đẩy ngược lại. Năm 1661, tu sĩ Franciscus Linus phản bác bằng &quot;giả thuyết sợi dây&quot;: trong ống Torricelli có những sợi dây vô hình kéo thủy ngân lên từ phía trên.</p><p>Boyle trả lời năm 1662 bằng một ống thủy tinh chữ J: nhánh ngắn hàn kín chứa không khí, rót thủy ngân vào nhánh dài để nén khí. Tích chiều cao cột khí và áp suất dao động trong khoảng 1398–1414, lệch nhau dưới 1%. Ống chữ J không có khoảng trống nào cho sợi dây bám, chỉ có một khối khí bị nén đỡ cột thủy ngân cao gấp 3 lần áp suất khí quyển; giả thuyết sợi dây không dự đoán được gì cho tình huống ấy, nên thua. Đây là kiểu lập luận sẽ lặp lại suốt tuần: phân xử giữa hai giả thuyết bằng một tình huống mà chỉ một bên dự đoán được.</p><p>Năm 1687, Newton (<em>Principia</em>, quyển II, mệnh đề 23) biến &quot;lò xo&quot; thành toán học: nếu các hạt đứng yên và đẩy hạt bên cạnh bằng lực tỉ lệ nghịch với khoảng cách thì pV = hằng số. Nhờ uy tín của Newton, bức tranh tĩnh này thống trị hơn một thế kỉ.</p>"
+    },
+    {
+     "ma": "2.2",
+     "ten": "Lí thuyết: các định luật khí",
+     "loai": "li-thuyet",
+     "html": "<div class=\"bang\"><table><thead><tr><th>Định luật</th><th>Phát biểu</th><th>Điều kiện giữ không đổi</th></tr></thead><tbody><tr><td>Boyle (1662)</td><td>pV = hằng số</td><td>n, T</td></tr><tr><td>Charles (1787) – Gay-Lussac (1802)</td><td>V/T = hằng số</td><td>n, p</td></tr><tr><td>Gay-Lussac (áp suất)</td><td>p/T = hằng số</td><td>n, V</td></tr><tr><td>Avogadro (1811)</td><td>V/n = hằng số</td><td>p, T</td></tr></tbody></table></div><p>Gộp lại được <strong>phương trình trạng thái khí lí tưởng</strong>:</p><div class=\"ct\"><span>pV = nRT</span></div><p>với T là nhiệt độ tuyệt đối (K). Hệ quả thường dùng:</p><ul><li><strong>Thể tích mol ở điều kiện chuẩn.</strong> Chương trình 2018 dùng điều kiện chuẩn 25 °C, 1 bar: V<sub>m</sub> = RT/p = 0,08314 × 298,15 : 1 = <strong>24,79 L/mol</strong>. (Sách cũ dùng 0 °C, 1 atm với 22,4 L/mol.)</li><li><strong>Khối lượng riêng và khối lượng mol.</strong> Vì n = m/M: d = m/V = pM/(RT), hay M = dRT/p.</li><li><strong>Tỉ khối so với không khí</strong> = M : 29 (M trung bình của không khí ≈ 28,96 g/mol).</li><li><strong>Cùng p và T, tỉ lệ thể tích bằng tỉ lệ số mol.</strong> Bài toán hỗn hợp khí có thể giải bằng thể tích, không cần đổi ra mol.</li></ul><p><strong>Chọn R theo đơn vị.</strong> p theo atm, V theo L → R = 0,08206; p theo bar, V theo L → R = 0,08314; p theo Pa, V theo m³ → R = 8,314.</p>"
+    },
+    {
+     "ma": "2.3",
+     "ten": "Lí thuyết: hỗn hợp khí, định luật Dalton",
+     "loai": "li-thuyet",
+     "html": "<p>Trong hỗn hợp khí lí tưởng, mỗi khí gây ra một <strong>áp suất riêng phần</strong> p<sub>i</sub> bằng áp suất nó sẽ có nếu một mình chiếm cả bình:</p><div class=\"ct\"><span>p<sub>tổng</sub> = p₁ + p₂ + …,  p<sub>i</sub> = x<sub>i</sub>·p<sub>tổng</sub>,</span><small>với x<sub>i</sub> = n<sub>i</sub> / n<sub>tổng</sub> là phần mol.</small></div><p>Khi thu khí trên mặt nước, khí trong ống thu là hỗn hợp của khí đó và hơi nước bão hòa: p<sub>khí</sub> = p<sub>tổng</sub> − p<sub>H₂O</sub>.</p><p>Lịch sử có một chi tiết thú vị: Dalton (1801) tìm ra định luật này bằng mô hình tĩnh, cho rằng mỗi hạt khí chỉ đẩy những hạt cùng loại. Một mô hình sai đã cho ra một định luật đúng; mục 3 sẽ cho thấy thuyết động học giải thích nó tự nhiên hơn.</p>"
+    },
+    {
+     "ma": "2.4",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 2.1.</strong> Bình 5,00 L chứa O₂ ở 25 °C, 1,50 bar. Tính số mol và khối lượng O₂.</p><p><em>Lời giải.</em> n = pV/(RT) = 1,50 × 5,00 : (0,08314 × 298,15) = <strong>0,303 mol</strong>. Cứ 1 mol O₂ nặng 32,00 g, vậy 0,303 mol nặng 0,303 × 32,00 = <strong>9,68 g</strong>.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.2.</strong> Một khí X có khối lượng riêng 1,130 g/L ở điều kiện chuẩn (25 °C, 1 bar). X có thể là khí nào?</p><p><em>Lời giải.</em> Ở điều kiện chuẩn, cứ 1 mol chiếm 24,79 L; vậy 24,79 L khí X nặng 1,130 × 24,79 = 28,0 g, tức <strong>M = 28,0 g/mol</strong>. X có thể là N₂, CO hoặc C₂H₄; cần thêm dữ kiện hóa học để phân biệt.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 2.3.</strong> 4,0 g H₂ và 10,0 g He trong bình 4,3 L ở 0 °C. Tính áp suất tổng và áp suất riêng phần mỗi khí.</p><p><em>Lời giải.</em> n(H₂) = 4,0 : 2,0 = 2,0 mol; n(He) = 10,0 : 4,0 = 2,50 mol; tổng 4,5 mol. p = 4,5 × 0,08206 × 273 : 4,3 = <strong>23 atm</strong>. Cứ 4,5 mol ứng với 23 atm, vậy 2,0 mol H₂ ứng với 23 × 2,0 : 4,5 = <strong>10 atm</strong>; He là <strong>13 atm</strong>.</p></section>"
+    },
+    {
+     "ma": "2.5",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t1-b2.1",
+       "ma": "2.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Một bình argon 35,8 L được xả vào một bể chân không 1875 L. Áp suất cuối cùng là 721 mmHg. Tính áp suất ban đầu trong bình (atm). <em>(Theo Petrucci, bài 6.13.)</em></p>"
+      },
+      {
+       "id": "t1-b2.2",
+       "ma": "2.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Tính khối lượng riêng của không khí (M = 28,96 g/mol) và của CO₂ ở 25 °C, 1,00 atm. Vì sao CO₂ tích tụ dưới đáy giếng và hầm kín?</p>"
+      },
+      {
+       "id": "t1-b2.3",
+       "ma": "2.3",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>0,300 mol O₂ và 0,200 mol N₂ trong bình 5,00 L ở 27 °C. Tính áp suất riêng phần của O₂ (atm).</p>"
+      },
+      {
+       "id": "t1-b2.4",
+       "ma": "2.4",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Thu khí O₂ trên mặt nước ở 25 °C được 250 mL, áp suất tổng 755 mmHg. Áp suất hơi nước bão hòa ở 25 °C là 23,8 mmHg. Tính khối lượng O₂ thu được.</p>"
+      },
+      {
+       "id": "t1-b2.5",
+       "ma": "2.5",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Đốt cháy hoàn toàn 10 mL một hydrocarbon CₓHᵧ với 70 mL O₂ (dư). Sau phản ứng, làm lạnh để hơi nước ngưng tụ hết thì còn 55 mL khí; cho khí đi qua dung dịch KOH dư thì còn 25 mL. Các thể tích đo ở cùng điều kiện. Xác định công thức phân tử.</p>"
+      },
+      {
+       "id": "t1-b2.6",
+       "ma": "2.6",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Lốp xe đạp được bơm đến 2,20 bar (đồng hồ) lúc sáng 25 °C. Trưa nắng lốp nóng lên 55 °C, coi thể tích không đổi. Đồng hồ chỉ bao nhiêu? (Áp suất khí quyển 1,00 bar.)</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "3",
+   "ten": "Những viên đạn: thuyết động học phân tử",
+   "muc": [
+    {
+     "ma": "3.1",
+     "ten": "Câu chuyện: một ý tưởng đúng bị bỏ quên gần một thế kỉ",
+     "loai": "cau-chuyen",
+     "html": "<p>Năm 1738, Daniel Bernoulli (<em>Hydrodynamica</em>, chương X) vẽ một xi lanh có nắp di động đỡ quả nặng nhờ vô số hạt bay nhanh va vào. Ông suy ra định luật Boyle và cả việc áp suất tăng khi đun nóng. Ý tưởng bị bỏ qua gần một thế kỉ, không vì sai mà vì đi ngược hai trụ cột của thời đó: uy tín của Newton, và <strong>thuyết chất nhiệt</strong> của Lavoisier (nhiệt là một chất lỏng không trọng lượng bao quanh mỗi hạt, giữ các hạt đứng yên cách xa nhau).</p><p>Herapath (1820) và Waterston (1845) gửi bài về thuyết động học đều bị Hội Hoàng gia Anh từ chối. Bước ngoặt là Joule (1843–1850): một lượng công cơ học xác định luôn tạo ra một lượng nhiệt xác định, nên nhiệt là năng lượng, không phải một chất. Thuyết chất nhiệt sụp đổ, và năm 1857 Clausius đưa mô hình &quot;đạn&quot; thành dòng chính. Cùng một ý tưởng bị từ chối năm 1845 lại được chấp nhận năm 1857, vì giữa hai mốc ấy thứ chống lại nó đã bị đánh đổ.</p>"
+    },
+    {
+     "ma": "3.2",
+     "ten": "Lí thuyết: các giả thiết của thuyết động học",
+     "loai": "li-thuyet",
+     "html": "<ol><li>Khí gồm rất nhiều phân tử chuyển động hỗn loạn, không ngừng, không có hướng ưu tiên.</li><li>Kích thước phân tử không đáng kể so với khoảng cách giữa chúng.</li><li>Không có lực tương tác giữa các phân tử, trừ lúc va chạm.</li><li>Va chạm giữa các phân tử và với thành bình là va chạm đàn hồi (bảo toàn động năng).</li></ol><p>Khí thỏa mãn các giả thiết này là <strong>khí lí tưởng</strong>. Lưu ý: mô hình bỏ qua kích thước và lực tương tác, nhưng <strong>không</strong> bỏ qua va chạm.</p>"
+    },
+    {
+     "ma": "3.3",
+     "ten": "Lí thuyết: chứng minh pV = ⅓Nm⟨v²⟩",
+     "loai": "li-thuyet",
+     "html": "<p>Xét N phân tử, mỗi phân tử khối lượng m, trong hộp lập phương cạnh L, thể tích V = L³.</p><ol><li>Một phân tử có thành phần vận tốc v<sub>x</sub> va đàn hồi vào thành vuông góc với trục x: v<sub>x</sub> đổi thành −v<sub>x</sub>. Động lượng của phân tử thay đổi −2mv<sub>x</sub>, nên thành nhận động lượng 2mv<sub>x</sub>.</li><li>Phân tử quay lại đập vào chính thành đó sau khi đi quãng đường 2L, tức sau thời gian 2L/v<sub>x</sub>. Mỗi giây nó đập vào thành v<sub>x</sub>/(2L) lần.</li><li>Lực trung bình một phân tử tác dụng lên thành bằng động lượng nó truyền mỗi giây: F₁ = 2mv<sub>x</sub> × v<sub>x</sub>/(2L) = mv<sub>x</sub>²/L.</li><li>Cộng cho N phân tử và chia diện tích L²: p = Nm⟨v<sub>x</sub>²⟩/V, với ⟨v<sub>x</sub>²⟩ là trung bình của v<sub>x</sub>² trên mọi phân tử.</li><li>Vì không có hướng ưu tiên, ⟨v<sub>x</sub>²⟩ = ⟨v<sub>y</sub>²⟩ = ⟨v<sub>z</sub>²⟩, mà v² = v<sub>x</sub>² + v<sub>y</sub>² + v<sub>z</sub>², nên ⟨v<sub>x</sub>²⟩ = ⅓⟨v²⟩.</li></ol><p>Kết quả:</p><div class=\"ct\"><span>pV = ⅓Nm⟨v²⟩ = ⅔N⟨ε⟩,</span><small>với ⟨ε⟩ = ½m⟨v²⟩ là động năng tịnh tiến trung bình của một phân tử.</small></div><p><strong>Hai lỗi hay gặp.</strong> (1) Lấy thời gian giữa hai lần va vào cùng một thành là L/v<sub>x</sub> (quên đường về): kết quả gấp đôi. (2) Viết ⟨v⟩² thay cho ⟨v²⟩: bình phương của trung bình khác trung bình của bình phương.</p>"
+    },
+    {
+     "ma": "3.4",
+     "ten": "Lí thuyết: nhiệt độ là gì",
+     "loai": "li-thuyet",
+     "html": "<p>Đặt kết quả trên cạnh phương trình thực nghiệm pV = nRT = NkT (k = R/N<sub>A</sub> là hằng số Boltzmann):</p><div class=\"ct\"><span>⟨ε⟩ = 3/2·kT,  u<sub>rms</sub> = √⟨v²⟩ = √(3RT/M)</span></div><p>Ở cấp phân tử, nhiệt độ tuyệt đối chính là thước đo động năng tịnh tiến trung bình. Trong công thức u<sub>rms</sub>, M phải tính theo <strong>kg/mol</strong>.</p><p>Độ lớn: ở 300 K, ⟨ε⟩ = 1,5 × 1,381 × 10⁻²³ × 300 = 6,21 × 10⁻²¹ J ≈ 0,039 eV, nhỏ hơn năng lượng một liên kết hóa học (vài eV) khoảng một trăm lần; vì vậy ở nhiệt độ phòng các phân tử va chạm liên tục mà không vỡ.</p><p><strong>Hệ quả: giả thuyết Avogadro trở thành định lí.</strong> Năm 1811, Avogadro đề xuất thể tích bằng nhau chứa số phân tử bằng nhau, với H₂, Cl₂ là phân tử hai nguyên tử. Dalton và Berzelius phản đối; ý tưởng chỉ được chấp nhận sau hội nghị Karlsruhe năm 1860 nhờ Cannizzaro. Thuyết động học chứng minh nó: cùng T thì cùng ⟨ε⟩; từ pV = ⅔N⟨ε⟩, cùng p và V thì cùng N.</p><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 3.</strong> Chứng minh ở trên bỏ qua va chạm giữa các phân tử, trong khi mỗi phân tử va chạm hàng tỉ lần mỗi giây. Vì sao kết quả vẫn đúng?</p><p><em>Trả lời.</em> Va chạm đàn hồi giữa hai phân tử bảo toàn tổng động lượng và động năng; nó chỉ chuyển động lượng giữa các phân tử. Ở cân bằng, phân bố vận tốc không đổi: cứ một phân tử bị hất khỏi hướng tới thành thì về thống kê có một phân tử khác bị hất vào đúng hướng ấy với cùng vận tốc. Áp suất chỉ phụ thuộc mật độ và phân bố vận tốc của phân tử ngay sát thành, không phụ thuộc đường đi của từng phân tử.</p></section><section class=\"hop dao-sau\"><p><strong>Câu hỏi đào sâu 4.</strong> Một phân tử đơn lẻ có nhiệt độ không?</p><p><em>Trả lời.</em> Không. Nhiệt độ được định nghĩa qua trung bình động năng của rất nhiều phân tử ở cân bằng. Một phân tử có thể mang động năng gấp năm lần hay chỉ bằng một phần mười giá trị trung bình; nói nó &quot;có nhiệt độ 300 K&quot; vô nghĩa như nói một người &quot;có tuổi thọ trung bình 75 năm&quot;.</p></section>"
+    },
+    {
+     "ma": "3.5",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 3.1.</strong> Tính u<sub>rms</sub> của phân tử N₂ (M = 28,01 g/mol) ở 300 K.</p><p><em>Lời giải.</em> M = 0,02801 kg/mol. u<sub>rms</sub> = √(3 × 8,314 × 300 : 0,02801) = <strong>517 m/s</strong>, nhanh hơn tốc độ âm trong không khí (khoảng 347 m/s ở 300 K).</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 3.2.</strong> Ở cùng nhiệt độ, phân tử H₂ (2,016 g/mol) chuyển động nhanh hơn O₂ (32,00 g/mol) bao nhiêu lần? Động năng trung bình của chúng so với nhau thế nào?</p><p><em>Lời giải.</em> Cùng T nên cùng ⟨ε⟩ = 3/2·kT: động năng trung bình <strong>bằng nhau</strong>. Từ u<sub>rms</sub> ∝ 1/√M: u(H₂)/u(O₂) = √(32,00 : 2,016) = <strong>3,98</strong>, gần 4 lần. Phân tử nhẹ bù khối lượng nhỏ bằng tốc độ lớn.</p></section>"
+    },
+    {
+     "ma": "3.6",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t1-b3.1",
+       "ma": "3.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Tính u<sub>rms</sub> của nguyên tử He (4,003 g/mol) ở 300 K.</p>"
+      },
+      {
+       "id": "t1-b3.2",
+       "ma": "3.2",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Tính động năng tịnh tiến trung bình của một phân tử khí ở 25 °C, và của 1 mol khí đó (J/mol). Kết quả có phụ thuộc khí là gì không?</p>"
+      },
+      {
+       "id": "t1-b3.3",
+       "ma": "3.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Ở nhiệt độ nào nguyên tử Ne (20,18 g/mol) có u<sub>rms</sub> bằng u<sub>rms</sub> của He (4,003 g/mol) ở 300 K? <em>(Theo Petrucci, bài 6.77.)</em></p>"
+      },
+      {
+       "id": "t1-b3.4",
+       "ma": "3.4",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Nhiệt độ tuyệt đối của một khí tăng gấp đôi. u<sub>rms</sub> tăng bao nhiêu lần? Áp suất (ở thể tích không đổi) tăng bao nhiêu lần? Giải thích vì sao hai con số khác nhau bằng chính các bước chứng minh ở mục 3.3.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "4",
+   "ten": "Đạn không cùng tốc độ: phân bố Maxwell, khuếch tán và phóng lưu",
+   "muc": [
+    {
+     "ma": "4.1",
+     "ten": "Câu chuyện: Maxwell và ba lần kiểm chứng",
+     "loai": "cau-chuyen",
+     "html": "<p>Năm 1858, nhà khí tượng Buys-Ballot phản bác Clausius: nếu phân tử bay vài trăm m/s, mùi từ đầu phòng phải tới đầu kia trong chớp mắt; thực tế mất vài phút. Clausius trả lời bằng khái niệm <strong>quãng đường tự do trung bình</strong> λ: phân tử bay nhanh nhưng liên tục đổi hướng do va chạm.</p><p>Năm 1860, Maxwell chỉ ra rằng va chạm không thể giữ mọi phân tử ở cùng tốc độ, và tìm ra phân bố tốc độ. Từ đó ông tính được một kết quả chính ông thấy vô lí: độ nhớt của khí không phụ thuộc áp suất. Năm 1866, ông tự đo cùng vợ là Katherine, và kết quả xác nhận dự đoán. Năm 1955, Miller và Kusch cho chùm nguyên tử kali đi qua một hình trụ quay có rãnh xoắn, chỉ cho lọt nguyên tử có đúng một tốc độ, và đo được phân bố khớp với Maxwell. Mỗi lần kiểm chứng là một dự đoán mà mô hình &quot;lò xo&quot; không thể đưa ra.</p>"
+    },
+    {
+     "ma": "4.2",
+     "ten": "Lí thuyết: phân bố Maxwell và ba loại tốc độ",
+     "loai": "li-thuyet",
+     "html": "<p>Tỉ lệ phân tử có tốc độ trong khoảng từ v đến v + dv là F(v)dv, với</p><div class=\"ct\"><span>F(v) = 4πv² · (m/(2πkT))<sup>3/2</sup> · exp[−mv²/(2kT)]</span></div><p>F(v) là tích của hai thừa số ngược chiều: 4πv² (số cách để có tốc độ v, tăng theo v²) và thừa số mũ (xác suất có động năng ½mv², giảm nhanh khi v lớn). Vì vậy đường cong bằng 0 tại v = 0, đạt cực đại rồi giảm, có đuôi dài về phía tốc độ lớn. Tăng nhiệt độ thì đỉnh dịch sang phải và đường cong dẹt ra; khí nhẹ có đường cong rộng hơn khí nặng.</p><div class=\"bang\"><table><thead><tr><th>Loại tốc độ</th><th>Công thức</th><th>N₂ ở 300 K</th><th>Dùng khi</th></tr></thead><tbody><tr><td>Xác suất lớn nhất</td><td>u<sub>mp</sub> = √(2RT/M)</td><td>422 m/s</td><td>Đỉnh của đường phân bố</td></tr><tr><td>Trung bình</td><td>ū = √(8RT/(πM))</td><td>476 m/s</td><td>Tần số va chạm, phóng lưu</td></tr><tr><td>Căn quân phương</td><td>u<sub>rms</sub> = √(3RT/M)</td><td>517 m/s</td><td>Áp suất, động năng</td></tr></tbody></table></div><p>Tỉ lệ u<sub>mp</sub> : ū : u<sub>rms</sub> = 1 : 1,128 : 1,225, không phụ thuộc khí và nhiệt độ.</p>"
+    },
+    {
+     "ma": "4.3",
+     "ten": "Lí thuyết: khuếch tán, phóng lưu và định luật Graham",
+     "loai": "li-thuyet",
+     "html": "<ul><li><strong>Khuếch tán</strong>: các phân tử của một khí trộn lẫn vào khí khác do chuyển động hỗn loạn.</li><li><strong>Phóng lưu</strong>: phân tử khí thoát qua một lỗ rất nhỏ vào chân không.</li></ul><p>Năm 1846, Graham đo thời gian các khí thoát qua lỗ nhỏ, trước khi có thuyết động học, và thấy tốc độ thoát tỉ lệ nghịch với căn bậc hai khối lượng riêng. Thuyết động học giải thích: tốc độ phóng lưu tỉ lệ với ū ∝ 1/√M. Ở cùng p và T:</p><div class=\"ct\"><span>tốc độ₁ / tốc độ₂ = √(M₂ / M₁),  thời gian₁ / thời gian₂ = √(M₁ / M₂)</span></div><p><strong>Quãng đường tự do trung bình</strong> của phân tử đường kính d trong khí có mật độ n (phân tử/m³):</p><div class=\"ct\"><span>λ = 1 / (√2·π·d²·n)</span></div>"
+    },
+    {
+     "ma": "4.4",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 4.1.</strong> Cùng một thể tích khí X thoát qua lỗ nhỏ mất thời gian gấp 1,50 lần O₂ ở cùng điều kiện. Tính khối lượng mol của X.</p><p><em>Lời giải.</em> Thời gian thoát tỉ lệ với √M, nên M tỉ lệ với bình phương thời gian. Cứ thời gian 1 ứng với 32,00 g/mol, vậy thời gian 1,50 ứng với 32,00 × 1,50² = <strong>72,0 g/mol</strong>.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 4.2.</strong> Tính quãng đường tự do trung bình và số va chạm mỗi giây của một phân tử N₂ ở 300 K, 1 atm (d = 0,37 nm, ū = 476 m/s).</p><p><em>Lời giải.</em> n = p/(kT) = 101 325 : (1,381 × 10⁻²³ × 300) = 2,45 × 10²⁵ m⁻³. λ = 1 : (1,414 × 3,1416 × (0,37 × 10⁻⁹)² × 2,45 × 10²⁵) = <strong>6,7 × 10⁻⁸ m = 67 nm</strong>, khoảng 180 lần đường kính phân tử. Số va chạm mỗi giây: ū/λ = 476 : 6,7 × 10⁻⁸ ≈ <strong>7 × 10⁹ lần</strong>. Đây là lời giải cho phản bác của Buys-Ballot: đường đi của phân tử là một đường gấp khúc rất ngắn từng đoạn.</p></section>"
+    },
+    {
+     "ma": "4.5",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t1-b4.1",
+       "ma": "4.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Ở cùng điều kiện, tính tỉ lệ tốc độ phóng lưu: (a) của N₂ so với O₂; (b) của ²³⁵UF₆ so với ²³⁸UF₆ (M lần lượt 349,03 và 352,04 g/mol). <em>(Theo Petrucci, bài 6.83.)</em></p>"
+      },
+      {
+       "id": "t1-b4.2",
+       "ma": "4.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Một ống thủy tinh dài 1,00 m, nhét bông tẩm NH₃ đặc ở một đầu và bông tẩm HCl đặc ở đầu kia cùng lúc. Vòng khói trắng NH₄Cl xuất hiện cách đầu NH₃ bao xa? Coi tốc độ lan của mỗi khí tỉ lệ nghịch với √M.</p>"
+      },
+      {
+       "id": "t1-b4.3",
+       "ma": "4.3",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Nhìn đường phân bố Maxwell, giải thích vì sao Trái Đất giữ được N₂, O₂ mà gần như mất hết H₂ và He, dù u<sub>rms</sub> của H₂ ở tầng khí quyển cao (khoảng 1000 K) chỉ khoảng 3,5 km/s, nhỏ hơn nhiều tốc độ thoát 11,2 km/s.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "5",
+   "ten": "Khí thực: mô hình đạn gãy ở đâu",
+   "muc": [
+    {
+     "ma": "5.1",
+     "ten": "Câu chuyện: những khí &quot;vĩnh cửu&quot; và điểm tới hạn",
+     "loai": "cau-chuyen",
+     "html": "<p>Nếu phân tử là những điểm không hút nhau thì nén mãi khí cũng không hóa lỏng. Thực tế Faraday hóa lỏng được chlorine năm 1823, nhưng O₂, N₂, H₂ thì không, dù nén rất mạnh; người ta gọi chúng là các khí &quot;vĩnh cửu&quot;. Cùng lúc đó Regnault (1847) đo chính xác và thấy định luật Boyle chỉ đúng gần đúng.</p><p>Năm 1869, Thomas Andrews nén CO₂ ở nhiều nhiệt độ. Dưới khoảng 31 °C, khi nén có một đoạn thể tích giảm mạnh ở áp suất không đổi: lỏng và khí cùng tồn tại. Trên <strong>nhiệt độ tới hạn</strong> 30,92 °C, không có sự hóa lỏng đột ngột ở bất kì áp suất nào. Bí ẩn khí &quot;vĩnh cửu&quot; được giải: oxygen có T<sub>c</sub> = −118 °C, nitrogen −147 °C, nên ở nhiệt độ phòng chúng ở trên nhiệt độ tới hạn và không thể hóa lỏng chỉ bằng nén. Năm 1877, Cailletet và Pictet hóa lỏng oxygen bằng cách vừa nén vừa làm lạnh mạnh.</p><p>Năm 1873, van der Waals giữ nguyên mô hình đạn và sửa đúng hai chỗ mà mô hình lí tưởng bỏ qua: kích thước phân tử và lực hút giữa chúng. Phương trình của ông mô tả được cả khí, lỏng và điểm tới hạn; năm 1908 Kamerlingh Onnes dựa vào đó hóa lỏng được heli, khí &quot;vĩnh cửu&quot; cuối cùng.</p>"
+    },
+    {
+     "ma": "5.2",
+     "ten": "Lí thuyết: hệ số nén",
+     "loai": "li-thuyet",
+     "html": "<p>Độ lệch khỏi khí lí tưởng được đo bằng <strong>hệ số nén</strong>:</p><div class=\"ct\"><span>Z = pV / (nRT)</span></div><ul><li>Khí lí tưởng: Z = 1 ở mọi điều kiện.</li><li>Z &lt; 1: khí chiếm ít chỗ hơn khí lí tưởng (dễ nén hơn); lực hút giữa các phân tử chiếm ưu thế.</li><li>Z &gt; 1: khí chiếm nhiều chỗ hơn (khó nén hơn); kích thước phân tử chiếm ưu thế.</li><li>Khi p → 0, mọi khí thực có Z → 1. Ở áp suất vừa phải và nhiệt độ thấp thường Z &lt; 1; ở áp suất rất cao luôn Z &gt; 1.</li></ul><p>Khí thực gần lí tưởng nhất khi <strong>áp suất thấp và nhiệt độ cao</strong>.</p>"
+    },
+    {
+     "ma": "5.3",
+     "ten": "Lí thuyết: phương trình van der Waals",
+     "loai": "li-thuyet",
+     "html": "<div class=\"ct\"><span>(p + an²/V²)(V − nb) = nRT</span></div><ul><li><strong>nb</strong>: phần thể tích bị chính các phân tử chiếm, phải trừ khỏi thể tích bình. Hai quả cầu bán kính r không thể có tâm gần nhau hơn 2r, nên quanh mỗi phân tử có một vùng cấm thể tích (4/3)π(2r)³, gấp 8 lần thể tích phân tử; vùng cấm thuộc về một cặp nên chia đôi, được b ≈ 4N<sub>A</sub>·(4/3)πr³.</li><li><strong>an²/V²</strong>: hiệu chỉnh lực hút. Lực hút làm giảm áp suất qua hai con đường, mỗi con đường tỉ lệ với mật độ n/V: mỗi cú va vào thành yếu đi (phân tử sát thành bị phân tử phía trong kéo lại), và số cú va mỗi giây cũng tỉ lệ với n/V. Tích hai thừa số cho (n/V)².</li></ul><div class=\"bang\"><table><thead><tr><th>Khí</th><th>a (L²·bar·mol⁻²)</th><th>b (L·mol⁻¹)</th><th>T<sub>c</sub> (K)</th></tr></thead><tbody><tr><td>He</td><td>0,0346</td><td>0,0238</td><td>5,2</td></tr><tr><td>H₂</td><td>0,2476</td><td>0,02661</td><td>33</td></tr><tr><td>N₂</td><td>1,370</td><td>0,0387</td><td>126</td></tr><tr><td>O₂</td><td>1,382</td><td>0,0319</td><td>155</td></tr><tr><td>CO₂</td><td>3,658</td><td>0,0429</td><td>304</td></tr><tr><td>SO₂</td><td>7,857</td><td>0,0879</td><td>431</td></tr></tbody></table></div><p>(a, b theo Petrucci, bảng 6.5; T<sub>c</sub> làm tròn.) Khí có a lớn (lực hút mạnh) thì có T<sub>c</sub> cao và dễ hóa lỏng.</p><p><strong>Điểm tới hạn theo van der Waals.</strong> Tại điểm tới hạn, đường đẳng nhiệt có điểm uốn nằm ngang. Giải ra: V<sub>m,c</sub> = 3b, T<sub>c</sub> = 8a/(27Rb), p<sub>c</sub> = a/(27b²).</p>"
+    },
+    {
+     "ma": "5.4",
+     "ten": "Ví dụ minh họa",
+     "loai": "vi-du",
+     "html": "<section class=\"hop vi-du\"><p><strong>Ví dụ 5.1.</strong> 1,50 mol SO₂ trong bình 10,0 L ở 298 K. So sánh áp suất theo phương trình van der Waals và theo khí lí tưởng. <em>(Theo Petrucci, bài 6.88.)</em></p><p><em>Lời giải.</em> Lí tưởng: p = 1,50 × 0,08314 × 298 : 10,0 = <strong>3,72 bar</strong>. Van der Waals: p = nRT/(V − nb) − an²/V² = 1,50 × 0,08314 × 298 : (10,0 − 0,132) − 7,857 × 1,50² : 10,0² = 3,77 − 0,18 = <strong>3,59 bar</strong>. Áp suất thực nhỏ hơn 3,5% vì lực hút của SO₂ lớn (a lớn), lấn át hiệu chỉnh thể tích.</p></section><section class=\"hop vi-du\"><p><strong>Ví dụ 5.2.</strong> Ở 25 °C và 50 bar, xếp H₂, N₂, CH₄ (T<sub>c</sub> = 191 K), CO₂ theo Z tăng dần mà không tính. Khí nào có Z &gt; 1?</p><p><em>Lời giải.</em> So nhiệt độ đang xét với nhiệt độ tới hạn: khí có T<sub>c</sub> càng cao (lực hút càng mạnh) thì ở nhiệt độ phòng càng &quot;gần hóa lỏng&quot;, Z càng nhỏ. Thứ tự: <strong>CO₂ &lt; CH₄ &lt; N₂ &lt; H₂</strong> (giá trị tham khảo từ phương trình trạng thái thực: 0,68; 0,92; 0,996; 1,03). Chỉ <strong>H₂</strong> có Z &gt; 1: lực hút rất yếu (T<sub>c</sub> = 33 K), chỉ còn kích thước phân tử có tác dụng.</p></section>"
+    },
+    {
+     "ma": "5.5",
+     "ten": "Bài tập",
+     "loai": "bai-tap",
+     "html": "",
+     "bai": [
+      {
+       "id": "t1-b5.1",
+       "ma": "5.1",
+       "muc": 1,
+       "ten": "",
+       "html": "<p>Trong những điều kiện sau, khí N₂ gần lí tưởng nhất ở điều kiện nào: (a) 1 bar, 500 K; (b) 100 bar, 500 K; (c) 1 bar, 100 K; (d) 100 bar, 100 K? Giải thích.</p>"
+      },
+      {
+       "id": "t1-b5.2",
+       "ma": "5.2",
+       "muc": 2,
+       "ten": "",
+       "html": "<p>Dùng b của He (0,0238 L/mol) ước tính bán kính nguyên tử He theo công thức b = 4N<sub>A</sub>·(4/3)πr³. So với bán kính van der Waals của He (khoảng 140 pm).</p>"
+      },
+      {
+       "id": "t1-b5.3",
+       "ma": "5.3",
+       "muc": 3,
+       "ten": "Bình khí lặn.",
+       "html": "<p>Bình thép 12,0 L được nạp không khí đến 200 bar ở 27 °C. Với không khí: a = 1,373 L²·bar·mol⁻², b = 0,0373 L·mol⁻¹; hệ số nén thực đo Z = 1,032; M = 28,96 g/mol.<br>a) Tính khối lượng không khí trong bình theo mô hình khí lí tưởng.<br>b) Tính lại bằng phương trình van der Waals (giải bằng thử dần hoặc máy tính).<br>c) Tính lại bằng Z thực. Mô hình nào sai lệch nhiều nhất và theo chiều nào? Hệ quả với thợ lặn là gì?</p>"
+      },
+      {
+       "id": "t1-b5.4",
+       "ma": "5.4",
+       "muc": 4,
+       "ten": "Điểm tới hạn.",
+       "html": "<p>Từ phương trình van der Waals, chứng minh V<sub>m,c</sub> = 3b, T<sub>c</sub> = 8a/(27Rb), p<sub>c</sub> = a/(27b²) và Z<sub>c</sub> = 3/8. Kiểm tra với CO₂. Vì sao Z<sub>c</sub> thực của các khí (0,27–0,29) nhỏ hơn 3/8?</p>"
+      },
+      {
+       "id": "t1-b5.5",
+       "ma": "5.5",
+       "muc": 4,
+       "ten": "Nhiệt độ Boyle.",
+       "html": "<p>Ở áp suất thấp, phương trình van der Waals cho Z ≈ 1 + (b − a/(RT))·p/(RT). Tìm nhiệt độ Boyle T<sub>B</sub> (nhiệt độ mà Z ≈ 1 ở áp suất thấp) cho không khí. So với giá trị thực khoảng 347 K và giải thích.</p>"
+      },
+      {
+       "id": "t1-b5.6",
+       "ma": "5.6",
+       "muc": 4,
+       "ten": "Làm giàu uranium.",
+       "html": "<p>Mỗi tầng phóng lưu UF₆ nhân tỉ số ²³⁵U : ²³⁸U với α = √(352,04 : 349,03). Ước tính số tầng tối thiểu để nâng ²³⁵U từ 0,72% lên 3,0%. Vì sao nhà máy thật cần nhiều tầng hơn?</p>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "6",
+   "ten": "Câu hỏi thảo luận",
+   "muc": [
+    {
+     "ma": "6",
+     "ten": null,
+     "loai": "thao-luan",
+     "html": "<p>Các câu hỏi này không có một con số đáp án; em chuẩn bị lập luận để thảo luận trên lớp.</p>",
+     "bai": [
+      {
+       "id": "t1-tl1",
+       "ma": "1",
+       "muc": null,
+       "ten": "Một mô hình sai có thể cho định luật đúng không?",
+       "html": "<p>Dalton dùng mô hình hạt đứng yên với quầng chất nhiệt và rút ra đúng định luật áp suất riêng phần. Vậy lấy gì để nói mô hình &quot;đạn&quot; đúng hơn mô hình &quot;lò xo&quot;?</p>"
+      },
+      {
+       "id": "t1-tl2",
+       "ma": "2",
+       "muc": null,
+       "ten": "Không khí trong phòng học nặng bao nhiêu, và vì sao ta không thấy?",
+       "html": "<p>Phòng học 10 m × 8 m × 3,5 m.</p>"
+      },
+      {
+       "id": "t1-tl3",
+       "ma": "3",
+       "muc": null,
+       "ten": "Nếu nhiệt độ là động năng trung bình, vì sao gió 100 km/h không làm không khí nóng lên?",
+       "html": ""
+      },
+      {
+       "id": "t1-tl4",
+       "ma": "4",
+       "muc": null,
+       "ten": "Khí lí tưởng có tồn tại không? Nếu không, vì sao vẫn học?",
+       "html": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "so": "7",
+   "ten": "Mẹo khi dạy học sinh phổ thông",
+   "muc": [
+    {
+     "ma": "7",
+     "ten": null,
+     "loai": "meo",
+     "html": "<p>Tám mẹo dùng ngay khi dạy Hóa học 10–12 (chương trình 2018) và phần khí lí tưởng của Vật lí 12.</p><ol><li><strong>Dùng đúng điều kiện chuẩn mới.</strong> Điều kiện chuẩn 25 °C, 1 bar: 1 mol khí chiếm 24,79 L. Học sinh còn quen 22,4 L (0 °C, 1 atm) từ sách cũ và mạng; cho các em tự tính lại 24,79 = 0,08314 × 298,15 : 1 để nhớ vì sao.</li><li><strong>Thể tích là số mol.</strong> Cùng nhiệt độ và áp suất, tỉ lệ thể tích bằng tỉ lệ số mol. Bài hỗn hợp khí (đốt cháy, % thể tích) giải bằng thể tích luôn, như Bài 2.5.</li><li><strong>Tỉ khối so với không khí = M : 29.</strong> M &gt; 29 thì khí tích tụ dưới thấp: giải thích tai nạn ngạt CO₂ khi xuống giếng, hầm ủ, hầm phân. Một câu chuyện an toàn thực tế giúp học sinh nhớ công thức.</li><li><strong>Chọn R theo đơn vị áp suất.</strong> atm → 0,08206; bar → 0,08314; Pa và m³ → 8,314. Bảng ba dòng này dán đầu vở tránh được phần lớn lỗi đơn vị.</li><li><strong>Ba lỗi phải bắt:</strong> dùng °C thay cho K; để M theo g/mol trong công thức tốc độ (phải là kg/mol); quên cộng thể tích bình ban đầu khi xả khí sang bình khác (Bài 2.1).</li><li><strong>Mở bài bằng một con số gây sốc.</strong> &quot;Không khí trong lớp mình nặng bằng năm, sáu bạn cộng lại&quot; (khoảng 300 kg). Cho học sinh tự đo phòng và tính; hai phút là cả lớp tỉnh.</li><li><strong>Kể chuyện Puy de Dôme trong hai phút.</strong> Một giả thuyết, một dự đoán, một ống đối chứng: đây là ví dụ gọn nhất để dạy năng lực tìm hiểu khoa học mà không cần thuật ngữ phương pháp.</li><li><strong>Áp suất đo và áp suất tuyệt đối.</strong> Bài lốp xe (Bài 2.6) dạy luôn sự khác biệt này; học sinh giỏi sẽ nhớ mãi vì lần đầu tính ra 2,42 bar rồi phát hiện mình sai.</li></ol>"
+    }
+   ]
+  },
+  {
+   "so": "tk",
+   "ten": "Tài liệu tham khảo",
+   "muc": [
+    {
+     "ma": "tk",
+     "ten": null,
+     "loai": "tham-khao",
+     "html": "<ol><li>Nguyễn Đình Chi, <em>Hóa học đại cương</em>, chương 9.</li><li>R. H. Petrucci và cộng sự, <em>General Chemistry: Principles and Modern Applications</em>, 10th ed., Pearson, chương 6.</li><li>T. Graham (1846), On the motion of gases, <em>Phil. Trans. R. Soc.</em> 136, 573–631. <a href=\"https://doi.org/10.1098/rstl.1846.0029\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1098/rstl.1846.0029</a></li><li>R. Clausius (1857), Ueber die Art der Bewegung, welche wir Wärme nennen, <em>Ann. Phys.</em> 176, 353–380. <a href=\"https://doi.org/10.1002/andp.18571760302\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1002/andp.18571760302</a></li><li>J. C. Maxwell (1860), Illustrations of the dynamical theory of gases, <em>Phil. Mag.</em> 19, 19–32. <a href=\"https://doi.org/10.1080/14786446008642902\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1080/14786446008642902</a></li><li>T. Andrews (1869), On the continuity of the gaseous and liquid states of matter, <em>Phil. Trans. R. Soc.</em> 159, 575–590. <a href=\"https://doi.org/10.1098/rstl.1869.0021\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1098/rstl.1869.0021</a></li><li>R. C. Miller, P. Kusch (1955), Velocity distributions in potassium and thallium atomic beams, <em>Phys. Rev.</em> 99, 1314–1321. <a href=\"https://doi.org/10.1103/PhysRev.99.1314\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1103/PhysRev.99.1314</a></li><li>M. de Podesta và cộng sự (2013), A low-uncertainty measurement of the Boltzmann constant, <em>Metrologia</em> 50, 354–376. <a href=\"https://doi.org/10.1088/0026-1394/50/4/354\" target=\"_blank\" rel=\"noopener\">https://doi.org/10.1088/0026-1394/50/4/354</a></li></ol>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "ten": "Hóa đại cương 2",
+ "tuan": [
+  {
+   "so": 1,
+   "chuDe": "Chất khí",
+   "cauHoi": "Không khí là lò xo hay là đạn?",
+   "doc": "Nguyễn Đình Chi, Hóa học đại cương, chương 9",
+   "soMuc": 27,
+   "soBai": 22,
+   "coLiThuyet": true,
+   "soCau": 6
+  },
+  {
+   "so": 2,
+   "chuDe": "Nguyên lí I, nhiệt hóa học",
+   "cauHoi": "Nhiệt từ đâu ra?",
+   "doc": "Nguyễn Đình Chi, Hóa học đại cương, chương 10",
+   "coLiThuyet": false,
+   "soCau": 7
+  },
+  {
+   "so": 3,
+   "chuDe": "Nguyên lí II, entropy, Gibbs",
+   "cauHoi": "Cái gì đã mất đi?",
+   "doc": "Nguyễn Đình Chi, Hóa học đại cương, chương 11",
+   "coLiThuyet": false,
+   "soCau": 7
+  },
+  {
+   "so": 4,
+   "chuDe": "Động hóa học",
+   "cauHoi": null,
+   "doc": "Vũ Đăng Độ, Cơ sở lí thuyết các quá trình hóa học, chương động hóa học",
+   "coLiThuyet": false,
+   "soCau": 8
+  }
+ ]
+}
