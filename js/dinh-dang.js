@@ -7,7 +7,8 @@ const RE_DON_VI = new RegExp(`(\\d) (?=(?:${DON_VI})(?![\\p{L}\\d]))`, 'gu');
 // Chỉ số dưới viết bằng gạch chân (u_rms, p_khí quyển) và khoảng trắng không ngắt giữa số và đơn vị.
 export function kiHieu(html) {
   return html
-    .replace(/([\p{L}])_(tuyệt đối|khí quyển|nước biển|H₂O|m,c|\p{L}+)/gu, '$1<sub>$2</sub>')
+    .replace(/([\p{L}])_(tuyệt đối|khí quyển|hơi nước|nước biển|H₂O|m,c|\p{L}+)/gu, '$1<sub>$2</sub>')
+    .replace(/\^\(([^()]*)\)/g, '<sup>$1</sup>')
     .replace(/³ᐟ²/g, '<sup>3/2</sup>')
     .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
     .replace(RE_DON_VI, '$1\u00a0');

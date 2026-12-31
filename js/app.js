@@ -2,6 +2,7 @@ import { chayThu } from './cau-hinh.js';
 import { khoaHoc, nganHang, noiDungTuan, cauTuan } from './kho-chung.js';
 import { trangGV } from './giang-vien.js';
 import { trangDiemDanh } from './quet-ma.js';
+import { ganMoPhong } from './mo-phong.js';
 import { sangISO } from './danh-sach.js';
 import { h, tho, so, ngayGio, ngay } from './dom.js';
 import { veCau } from './cau.js';
@@ -231,6 +232,7 @@ async function dinhTuyen() {
   } catch (e) { console.error(e); ra = h('div', {}, h('h1', {}, 'Chưa tải được trang'), h('p', {}, 'Kiểm tra kết nối mạng rồi tải lại trang.'), h('a', { href: '#/' }, 'Về trang chủ')); }
   if (l !== luot) return;
   chinh.replaceChildren(...[ra].flat(3).filter(Boolean));
+  ganMoPhong(chinh);
   document.title = (chinh.querySelector('h1')?.textContent || 'Trang') + ' | Hóa đại cương 2';
   scrollTo(0, 0);
 }
